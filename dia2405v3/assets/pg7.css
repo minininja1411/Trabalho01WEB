@@ -1,0 +1,507 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/*------------------------------ esse é o treco da barra no topo-----------------------*/
+.linha {
+    position: absolute;
+    top: 0%;
+    left: 50%;
+    width: 100%;
+    height: 70px;
+    background: #000000;
+    transform: translateX(-50%);
+    z-index: 9999;
+
+    display: flex;
+    align-items: center;
+    /* usei pra centralizar verticalmente esse treco */
+    justify-content: space-between;
+    /* esse vai colocar cada grupinho pra cda lado */
+    padding: 0 50px;
+    /* esse é pra criar um espaço na tela pra não grudar nwela */
+    box-sizing: border-box;
+}
+
+.logo-groupo {
+    display: flex;
+    flex-direction: column;
+    /* vai ficat um embaixo do outrop */
+}
+
+.titulo-maior {
+    color: #D4AF37;
+    /* Dourado */
+    font-size: 23px;
+    font-weight: bold;
+    line-height: 1;
+    font-family: sans-serif;
+    letter-spacing: 2px;
+    /* esse é pra tirar o espaço tão grande entre as linhas */
+}
+
+.subtitulo-menor {
+    color: rgb(224, 224, 224);
+    font-size: 11px;
+    letter-spacing: 1px;
+    font-family: grotesque, sans-serif;
+}
+
+.links a {
+    color: white;
+    text-decoration: none;
+    margin-left: 40px;
+    /* pra fazer o espaço entre as palavras */
+    font-size: 16px;
+}
+
+.links a:hover {
+    color: #D4AF37;
+    /* usa pra mudar de cor ao passart o mouse */
+}
+
+.lupa-chique {
+    width: 14px;
+    height: 14px;
+    border: 1.5px solid white;
+    /* esse é o traço fino dourado */
+    border-radius: 50%;
+    position: relative;
+    margin-left: 25px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: inline-block;
+}
+
+/* esse é do cabo da lupa */
+.lupa-chique::after {
+    content: "";
+    position: absolute;
+    width: 1.5px;
+    height: 7px;
+    background: white;
+    bottom: -4px;
+    right: -3px;
+    transform: rotate(-45deg);
+}
+
+/* esse é probrilho do mouse */
+.lupa-chique:hover {
+    border-color: #D4AF37;
+    transform: scale(1.2);
+    box-shadow: 0 0 10px rgba(212, 175, 55, 0.5);
+    /* Um leve brilho dourado */
+}
+
+.lupa-chique:hover::after {
+    background: #D4AF37;
+}
+
+.links {
+    display: flex;
+    align-items: center;
+    overflow: visible;
+}
+
+/*------------------------esse é o fim do treco da barra no topo-----------------------*/
+html {
+    scroll-behavior: smooth;
+
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+
+}
+
+body::-webkit-scrollbar {
+    display: none;
+}
+
+body {
+    background-color: black;
+}
+
+/*-------------------------------- IMAGEM FDP-----------------------*/
+.foto {
+    position: relative;
+    height: 600px;
+    background: url("img/harakiri-canto-dos-classicos-1.jpg") center/cover no-repeat;
+    display: block;
+    align-items: center;
+    justify-content: center;
+    margin-top: 70px;
+}
+
+.camada {
+    position: absolute;
+    inset: 0;
+
+    background:
+        linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
+        linear-gradient(to top, black 0%, rgba(0, 0, 0, 0.8) 35%, transparent 70%),
+        linear-gradient(to right, rgba(0, 0, 0, 0.6) 0%, transparent 20%, transparent 80%, rgba(0, 0, 0, 0.6) 100%);
+}
+
+.alinhador-de-texto {
+    width: 90%;
+    max-width: 2000px;
+    margin: 0 auto;
+    /* isso é pra fazer o gridzinho ficar no meio acho */
+    position: relative;
+    height: 100%;
+    /* pra altura da imagem */
+}
+
+.texto-inferior {
+    position: absolute;
+    bottom: 50px;
+    left: 20px;
+    z-index: 10;
+    text-align: left;
+    display: block;
+    width: auto;
+    height: auto;
+}
+
+.titulo-f {
+    font-size: 60px;
+    color: white;
+    /* esse é o dourado */
+    margin: 0;
+    line-height: 1;
+    text-shadow: 3px 3px 10px rgba(0, 0, 0, 0.9);
+}
+
+.sub-f {
+    font-size: 18px;
+    margin: 10px 0;
+    letter-spacing: 2px;
+    font-weight: 400;
+    opacity: 0.9;
+    color: #D4AF37;
+}
+
+.desc-f {
+    font-size: 14px;
+    color: white;
+    max-width: 400px;
+    /* esse é pro texto não esticar muito */
+    line-height: 1.6;
+}
+
+.botao-destaques {
+    display: inline-block;
+    /* esse far a borsa envolver apenas o texto  */
+    margin-top: 25px;
+    /* espaço entre o texto acima e a caixinha */
+    padding: 10px 25px;
+    /* espaço interno pra não colar o texto n treco */
+    border: 1px solid #D4AF37;
+    color: white;
+    border-radius: 8px;
+    font-family: sans-serif;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    /* espaço entrwe as letras */
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-decoration: none
+}
+
+/* esse faz efeito de hover */
+.botao-destaques:hover {
+    background-color: #D4AF37;
+    /* fundo ao passar o mouse  */
+    color: black;
+}
+
+/*-----------------fim imagem-----------------*/
+
+/*.texto {
+    position: relative;
+    text-align: center;
+    color: #b9982b;
+    max-width: 700px;
+    padding: 20px;
+    z-index: 2;
+    align-items: flex-start;
+    height: 100vh;
+    padding-top: 35vh;
+    box-sizing: border-box;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+}
+
+.h1 {
+    position: absolute;
+    font-size: 40px;
+    line-height: 1.4;
+    font-weight: 600;
+    font-family: georgia, serif;
+}*/
+
+/*-------------------------------- esse é do grid acho, sla, já me perdi-----------------------*/
+/*.grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 20px;
+    padding: 20px;
+    margin-top: 10px;
+    max-width: 2000px;
+    margin: 5px auto;
+    width: 90%;
+}*/
+.grid {
+    display: grid;
+    grid-template-columns: repeat(60, 1fr);
+    /* esse divide a teçla em 60 pedaço */
+    gap: 20px;
+    padding: 20px;
+    width: 90%;
+    max-width: 2000px;
+    margin: 0 auto;
+}
+
+.grid1 {
+    background-color: #292929;
+    display: flex;
+    flex-direction: row;
+    padding: 0;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: 0.3s;
+    position: relative;
+
+
+}
+
+.grid1 img {
+    width: 300px;
+    height: auto;
+    object-fit: cover;
+    display: block;
+    filter: brightness(1);
+    transition: 0.3s ease;
+
+}
+
+.grid1::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.3);
+    transition: 0.3s ease;
+}
+
+.grid1:hover img {
+    filter: brightness(1);
+}
+
+/* isso é pro treco das sombras no card */
+.grid1:hover::after {
+    background: rgba(0, 0, 0, 0);
+}
+
+.primeira-linha-largo {
+    grid-column: span 41;
+    height: 450px;
+}
+
+.segunda-linha-meio {
+    grid-column: span 30;
+}
+
+.grid2 {
+    grid-column: span 19;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.texto1 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 20px;
+    /*flex: 1;
+    padding-right: 20px;*/
+    /* tira o padding de dentro e da espaço na direita */
+
+}
+
+.textosodomaior {
+    flex: 1;
+    padding-right: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.textosodomaior h1 {
+    position: top;
+    color: #f0f0f0;
+}
+
+.textosodomaior h2 {
+    font-size: 25px;
+    margin: 1px 0 1px;
+    color: #D4AF37;
+    margin-bottom: 5px;
+}
+
+.textosodomaior p {
+    margin-bottom: 15px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: #A0A0A0;
+}
+
+.conteudo-flex-largo {
+    display: flex;
+    flex-direction: row;
+    /* pra ficar ladpo a lado */
+    flex: 1;
+    padding: 20px;
+    z-index: 10;
+    justify-content: center;
+}
+
+.coluna-mini-cards {
+    display: flex;
+    flex-direction: column;
+    /* fica um em cima do outro */
+    gap: 20px;
+    width: 400px;
+    margin-left: 20px;
+    /* afasta o texto merda da sinopse  */
+}
+
+.mini-card {
+    background: rgb(15, 15, 15);
+    border: 1px solid #333;
+    border-radius: 10px;
+    flex: 1;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.mini-card h3 {
+    color: #D4AF37;
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+
+.mini-card span {
+    color: white;
+    font-size: 15px;
+}
+
+.texto1 h1 {
+    position: top;
+    color: #D4AF37;
+}
+
+.texto1 h2 {
+    font-size: 25px;
+    margin: 1px 0 1px;
+    color: #D4AF37;
+    margin-bottom: 5px;
+}
+
+.texto1 p {
+    margin-bottom: 15px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: #A0A0A0;
+}
+
+.grid2 {
+    grid-column: span 19;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    border-left: 1px solid #D4AF37;
+    padding-left: 20px;
+    /* espaço entre linha e conteudo da direita  */
+}
+
+.detalhes, .tags {
+    background: #292929;
+    height: 215px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 0 25px;       /* pras bordas internas laterais */
+    box-sizing: border-box; /* pro card não mudar de tamanho */
+}
+
+.lista-tags {
+    list-style: none; /* tira o ponto preto */
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-wrap: wrap;      /* pros itens quebrarem na proxima coluna */
+    flex-direction: row;  /* alinha em linha pra dividir p espaço */
+}
+
+.lista-tags li {
+    color: #A0A0A0;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, sans-serif;
+    margin-bottom: 5px;
+    width: 50%;           /* faz cada item ocupar metade do card */
+    box-sizing: border-box;
+}
+
+.lista-tags li::before {
+    content: "• ";      /* adiciona o ponto de bosta */
+    color: #D4AF37;     /* deixa o ponto de bosta dourado */
+    font-weight: bold;
+    margin-right: 8px;  /* esse é pro espaço entre o ponto e a palavra  */
+}
+
+.textog21 h1 {
+    position: top;
+    color: #D4AF37;
+}
+
+.textog21 p {
+    margin-bottom: 15px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: #A0A0A0;
+}
+
+.textog22 h1 {
+    position: top;
+    color: #D4AF37;
+}
+
+.textog22 p {
+    margin-bottom: 15px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: #A0A0A0;
+}
+
+
+
+
+/*.button {
+  margin-top: 20px;
+  padding: 12px 24px;
+  border: none;
+  background: #00000000;
+  color: white;
+  font-size: 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+}*/
+.rodape-limpo {
+    text-align: center;
+    padding: 60px 20px;
+    color: #444444;
+    font-size: 0.8rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}

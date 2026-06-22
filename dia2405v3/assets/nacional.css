@@ -1,0 +1,327 @@
+/*------------------------------ esse é o treco da barra no topo-----------------------*/
+.linha {
+    position: absolute;
+    top: 0%;
+    left: 50%;
+    width: 100%;
+    height: 70px;
+    background: #000000;
+    transform: translateX(-50%);
+    z-index: 9999;
+
+    display: flex;
+    align-items: center;
+    /* usei pra centralizar verticalmente esse treco */
+    justify-content: space-between;
+    /* esse vai colocar cada grupinho pra cda lado */
+    padding: 0 50px;
+    /* esse é pra criar um espaço na tela pra não grudar nwela */
+    box-sizing: border-box;
+}
+
+.logo-groupo {
+    display: flex;
+    flex-direction: column;
+    /* vai ficat um embaixo do outrop */
+}
+
+.titulo-maior {
+    color: #D4AF37;
+    /* Dourado */
+    font-size: 23px;
+    font-weight: bold;
+    line-height: 1;
+    font-family: sans-serif;
+    letter-spacing: 2px;
+    /* esse é pra tirar o espaço tão grande entre as linhas */
+}
+
+.subtitulo-menor {
+    color: rgb(224, 224, 224);
+    font-size: 11px;
+    letter-spacing: 1px;
+    font-family: grotesque, sans-serif;
+}
+
+.links a {
+    color: white;
+    text-decoration: none;
+    margin-left: 40px;
+    /* pra fazer o espaço entre as palavras */
+    font-size: 16px;
+}
+
+.links a:hover {
+    color: #D4AF37;
+    /* usa pra mudar de cor ao passart o mouse */
+}
+
+.lupa-chique {
+    width: 14px;
+    height: 14px;
+    border: 1.5px solid white;
+    /* esse e o traço fino dourado */
+    border-radius: 50%;
+    position: relative;
+    margin-left: 25px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: inline-block;
+}
+
+/* esse é do cabo da lupa que tá quebrado tenho que mudar */
+.lupa-chique::after {
+    content: "";
+    position: absolute;
+    width: 1.5px;
+    height: 7px;
+    background: white;
+    bottom: -4px;
+    right: -3px;
+    transform: rotate(-45deg);
+}
+
+/* esse é probrilho do mouse */
+.lupa-chique:hover {
+    border-color: #D4AF37;
+    transform: scale(1.2);
+    box-shadow: 0 0 10px rgba(212, 175, 55, 0.5);
+    /* Um leve brilho dourado */
+}
+
+.lupa-chique:hover::after {
+    background: #D4AF37;
+}
+
+.links {
+    display: flex;
+    align-items: center;
+    overflow: visible;
+}
+
+
+/*------------------------------ imagem-----------------------*/
+.imagem-fundo-fade {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    
+    /* esse aumenta o tamanho pra colocar aquela borda no final dourada que acho que nã ogostei mais sla vou ver dpps */
+    height: calc(70vh + 5px); 
+
+    background-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.1) 0%, rgba(0, 0, 0, 0.8) 80%, rgba(0, 0, 0, 1) 100%),
+        url('../assets/img/hojebanner3.jpg');
+
+    background-size: cover;
+    background-position: center top;
+    opacity: 1; 
+    z-index: -1;
+    pointer-events: none;
+}
+
+/* ------- geral do corpo da pagina */
+html {
+    scroll-behavior: smooth !important; 
+}
+
+body {
+    background-color: #000000;
+    color: #f5f5f5;
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden; /* sumir com a barra horizontal */
+    scrollbar-width: none; 
+    -ms-overflow-style: none; 
+}
+
+html::-webkit-scrollbar,
+body::-webkit-scrollbar {
+    display: none;
+    width: 0 !important;
+    height: 0 !important;
+}
+
+/* ------- esse é do titulo (lembrar de mudar o tuitulo) */
+.titulo-pagina {
+    text-align: center;
+    padding: 80px 20px 40px 20px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.titulo-pagina h1 {
+    font-family: 'Georgia', serif;
+    font-size: 3rem;
+    font-weight: 300;
+    letter-spacing: 3px;
+    margin: 0 0 15px 0;
+    text-transform: uppercase;
+    color: #D4AF37;
+}
+
+.subtitulo-pagina {
+    font-size: 1rem;
+    color: #a8a8a8;
+    letter-spacing: 1px;
+    font-style: italic;
+    margin: 0;
+}
+
+/* ----- esse é pra coluna lateral pras duas na vdd */
+.layout-tres-colunas {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+.coluna-lateral {
+    width: 200px;
+    position: sticky; /* pra trava a bosta do treco lateral */
+    top: 100px;
+}
+
+
+.caixa-destaque {
+    background-color: #121212;
+    padding: 25px;
+    border-radius: 8px;
+    border: 1px solid rgba(255, 255, 255, 0.03);
+}
+
+.caixa-destaque h4 {
+    font-family: 'Georgia', serif;
+    font-size: 1.1rem;
+    margin: 0 0 15px 0;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #D4AF37;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    padding-bottom: 10px;
+}
+
+.caixa-destaque ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.caixa-destaque li {
+    margin-bottom: 12px;
+}
+
+.caixa-destaque a {
+    color: #b3b3b3;
+    text-decoration: none;
+    font-size: 0.85rem;
+    transition: color 0.2s ease;
+}
+
+.caixa-destaque a:hover {
+    color: #D4AF37;
+}
+
+.linha-tempo-container {
+    flex: 1;
+    max-width: 800px;
+    margin: 0 40px;
+    padding: 20px;
+}
+
+/* ------ esse é os card maior (lembrar de apagar os menores) */
+.linha-tempo-container {
+    flex: 1;
+    max-width: 1000px;
+    margin: 0 40px;
+    padding: 20px;
+}
+
+.linha-tempo-item {
+    margin-bottom: 100px;
+}
+
+.item-ano {
+    display: flex;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.item-ano h2 {
+    font-family: 'Georgia', serif;
+    font-size: 2.8rem;
+    color: #D4AF37;
+    margin: 0 25px 0 0;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.ponto-linha {
+    flex: 1;
+    height: 1px;
+    background-color: rgba(223, 183, 108, 0.3);
+}
+
+.card-historico-longo {
+    background-color: transparent;
+    border: none;
+    box-shadow: none;
+    overflow: visible;
+}
+
+.card-imagem-topo {
+    width: 100%;
+    height: 380px;
+    margin-bottom: 35px;
+}
+
+.card-imagem-topo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 4px;
+    filter: grayscale(15%);
+    border-bottom: 2px solid #D4AF37;
+}
+
+.card-texto-baixo {
+    padding: 0;
+}
+
+.card-texto-baixo h3 {
+    font-family: 'Georgia', serif;
+    font-size: 2rem;
+    margin: 0 0 25px 0;
+    font-weight: 300;
+    letter-spacing: 1px;
+    color: #D4AF37;
+    text-transform: uppercase;
+}
+
+.card-texto-baixo .bloco-paragrafos {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    /* duas colunas */
+    gap: 40px;
+}
+
+.card-texto-baixo p {
+    color: #cccccc;
+    font-size: 1.05rem;
+    line-height: 1.8;
+    margin: 0 0 20px 0;
+    text-align: justify;
+}
+
+/* ---- esse é do rodape tem que mudar achei feio mas to sem tempo ent fiz esse basico ms */
+.rodape-limpo {
+    text-align: center;
+    padding: 60px 20px;
+    color: #444444;
+    font-size: 0.8rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}

@@ -1,0 +1,367 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#050505;
+    color:white;
+    font-family:'Montserrat', sans-serif;
+    overflow-x:hidden;
+}
+
+
+
+.linha {
+    position: absolute;
+    top: 0%;
+    left: 50%;
+    width: 100%;
+    height: 70px;
+    background: #000000;
+    transform: translateX(-50%);
+    z-index: 9999;
+
+    display: flex;
+    align-items: center;
+    /* usei pra centralizar verticalmente esse treco */
+    justify-content: space-between;
+    /* esse vai colocar cada grupinho pra cda lado */
+    padding: 0 50px;
+    /* esse é pra criar um espaço na tela pra não grudar nwela */
+    box-sizing: border-box;
+}
+
+.logo-groupo {
+    display: flex;
+    flex-direction: column;
+    /* vai ficat um embaixo do outrop */
+}
+
+.titulo-maior {
+    color: #D4AF37;
+    /* Dourado */
+    font-size: 23px;
+    font-weight: bold;
+    line-height: 1;
+    font-family: sans-serif;
+    letter-spacing: 2px;
+    /* esse é pra tirar o espaço tão grande entre as linhas */
+}
+
+.subtitulo-menor {
+    color: rgb(224, 224, 224);
+    font-size: 11px;
+    letter-spacing: 1px;
+    font-family: grotesque, sans-serif;
+}
+
+.links a {
+    color: white;
+    text-decoration: none;
+    margin-left: 40px;
+    /* pra fazer o espaço entre as palavras */
+    font-size: 16px;
+}
+
+.links a:hover {
+    color: #D4AF37;
+    /* usa pra mudar de cor ao passart o mouse */
+}
+
+.lupa-chique {
+    width: 14px;
+    height: 14px;
+    border: 1.5px solid white;
+    /* esse é o traço fino dourado */
+    border-radius: 50%;
+    position: relative;
+    margin-left: 25px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: inline-block;
+}
+
+/* esse é do cabo da lupa */
+.lupa-chique::after {
+    content: "";
+    position: absolute;
+    width: 1.5px;
+    height: 7px;
+    background: white;
+    bottom: -4px;
+    right: -3px;
+    transform: rotate(-45deg);
+}
+
+/* esse é probrilho do mouse */
+.lupa-chique:hover {
+    border-color: #D4AF37;
+    transform: scale(1.2);
+    box-shadow: 0 0 10px rgba(212, 175, 55, 0.5);
+    /* um leve brilho dourado */
+}
+
+.lupa-chique:hover::after {
+    background: #D4AF37;
+}
+
+.links {
+    display: flex;
+    align-items: center;
+    overflow: visible;
+}
+
+
+.video{
+
+    position:relative;
+    height:100vh;
+    overflow:hidden;
+ background: url("../assets/img/Irmaos-Lumiere-Fundo-Site.png") center/cover no-repeat;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+.video-bg{
+   
+    position:absolute;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+.sombra{
+    position:absolute;
+    inset:0;
+
+    background:
+    linear-gradient(to bottom,
+    rgba(0,0,0,0.3),
+    rgba(0,0,0,0.8));
+}
+
+.video-texto{
+    position:relative;
+    z-index:2;
+    text-align:center;
+    max-width:900px;
+    padding:20px;
+}
+
+.subtitulo{
+    color:#D4AF37;
+    letter-spacing:6px;
+    font-size:14px;
+}
+
+.video-texto h1{
+    font-family:'Cinzel', serif;
+    font-size:100px;
+    line-height:1;
+    margin:25px 0;
+    text-shadow:0 0 30px rgba(0,0,0,0.7);
+}
+
+.video-texto p{
+    font-size:20px;
+    color:#ddd;
+    line-height:1.8;
+    max-width:700px;
+    margin:auto;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:40px;
+    padding:16px 42px;
+    border:1px solid #D4AF37;
+    border-radius:50px;
+    text-decoration:none;
+    color:white;
+    letter-spacing:3px;
+    transition:0.4s;
+}
+
+.btn:hover{
+    background:#D4AF37;
+    color:black;
+
+    transform:translateY(-4px);
+    box-shadow:0 0 30px rgba(212,175,55,0.5);
+}
+
+
+
+.intro{
+    padding:140px 20px;
+
+    display:flex;
+    justify-content:center;
+}
+
+.intro-texto{
+    max-width:900px;
+
+    text-align:center;
+
+    background:rgba(255,255,255,0.03);
+
+    padding:60px;
+
+    border:1px solid rgba(255,255,255,0.08);
+    border-radius:25px;
+
+    backdrop-filter:blur(10px);
+}
+
+.intro-texto h2{
+    font-size:52px;
+    color:#D4AF37;
+
+    margin-bottom:30px;
+
+    font-family:'Cinzel', serif;
+}
+
+.intro-texto p{
+    color:#cfcfcf;
+    line-height:2;
+    font-size:18px;
+
+    margin-bottom:20px;
+}
+
+
+
+
+.tempo{
+    position:relative;
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+    padding:100px 0;
+}
+
+
+.linhat{
+    position:absolute;
+    left:50%;
+    top:0;
+    transform:translateX(-50%);
+
+    width:2px;
+    height:100%;
+
+    background:linear-gradient(to bottom, transparent, #D4AF37, transparent);
+}
+
+
+.card{
+    width:45%;
+    background:#111;
+    border-radius:18px;
+    overflow:hidden;
+
+    position:relative;
+
+    margin-bottom:80px;
+
+    box-shadow:0 0 25px rgba(0,0,0,0.5);
+
+    transition:0.4s;
+}
+
+.card:hover{
+    transform:scale(1.03);
+    box-shadow:0 0 40px rgba(212,175,55,0.25);
+}
+
+
+.card.esq{
+    left:0;
+}
+
+
+.card.dir{
+    left:55%;
+}
+
+.card img{
+    width:100%;
+    height:280px;
+    object-fit:cover;
+}
+
+
+.conteudo {
+    padding:25px;
+}
+
+.conteudo h3{
+    color:#D4AF37;
+    font-size:24px;
+    margin-bottom:10px;
+}
+
+.conteudo p{
+    color:#bbb;
+    line-height:1.7;
+}
+
+.card::before{
+    content:"";
+    position:absolute;
+
+    top:30px;
+
+    width:14px;
+    height:14px;
+
+    background:#D4AF37;
+    border-radius:50%;
+
+    box-shadow:0 0 15px #D4AF37;
+}
+
+
+.card.esq::before{
+    right:-39px;
+}
+
+
+.card.dir::before{
+    left:-39px;
+}
+
+
+@media(max-width:900px){
+
+    .linha{
+        left:10px;
+    }
+
+    .card{
+        width:100%;
+        left:0 !important;
+    }
+
+    .card::before{
+        left:-28px !important;
+    }
+}
+
+.rodape-limpo {
+    text-align: center;
+    padding: 60px 20px;
+    color: #444444;
+    font-size: 0.8rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}

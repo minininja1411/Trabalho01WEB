@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lumier</title>
+    <link rel="stylesheet" href="assets/teste1.css">
+    <link rel="icon" type="image/png" href="assets/img/gummogrande.jpg">
+</head>
+
+<body>
+
+    <div class="trailer">
+        <nav>
+            <button id="btnSom" class="botao-som">Som Off</button>
+            <ul>
+                <li><a href="historia.html">História</a></li>
+                <li><a href="nacional.html">Nacional</a></li>
+            </ul>
+        </nav>
+        <!-- coloquei o id meuVideo para o java -->
+        <video id="meuVideo" autoplay muted loop playsinline>
+            
+        </video>
+
+        <div class="conteudo">
+            <span class="cinema-tag">
+                curated cinema archive
+            </span>
+            <h1>LUMIER</h1>
+
+            <p>
+                A melhor curadoria de filmes do clássico ao contemporâneo
+            </p>
+        </div>
+        <div class="scroll">
+            <a href="#g">Role para explorar ▼</a>
+        </div>
+
+
+    </div>
+    <section>
+        <div class="card">
+            <div id="g" class="grid">
+                <div class="grid1">
+                    <a href="pg2(filme)test.html">
+                        <img src="assets/img/come and see.jpg" alt="">
+                        <h1>Yan</h1>
+                        <p>Filmes de terror psicológico, drama queer e cinema cult, com histórias intensas sobre
+                            identidade,
+                            desejo e trauma. Uma seleção mais pesada, autoral e desconfortável, com estética
+                            experimental e
+                            temas profundos.</p>
+                    </a>
+                </div>
+                <div class="grid1">
+                    <a href="pg3.html">
+                        <img src="assets/img/TNBC_FinalDress_AveryBrunkus_326-scaled.png" alt="">
+                        <h1>Davi</h1>
+                        <p>Filmes de aventura, animação e fantasia leve, com muito humor e nostalgia. Uma lista bem pop,
+                            divertida e acessível, cheia de histórias criativas e universos imaginativos.</p>
+                    </a>
+                </div>
+
+                <div class="grid1">
+                    <a href="pg4.html">
+                        <img src="assets/img/lalalandgrandepequeno2.jpg" alt="">
+                        <h1>Mariana</h1>
+                        <p>Filmes animados e romances leves, geralmente emocionais e coloridos, com foco em amizade,
+                            família
+                            e descobertas pessoais. Um repertório doce, nostálgico e bastante afetivo.</p>
+                    </a>
+                </div>
+
+
+                <div class="grid1">
+                    <a href="pg5.html">
+                        <img src="assets/img/heavenly.png" alt="">
+                        <h1>Ana</h1>
+                        <p>Cinema alternativo, artístico e introspectivo, com dramas psicológicos, obras independentes e
+                            narrativas mais simbólicas. Uma seleção mais sensível, estranha às vezes, e com um toque
+                            autoral
+                            forte.</p>
+                    </a>
+                </div>
+
+                <div class="grid1">
+                    <a href="pg6.html">
+                        <img src="assets/img/mid.jpg" alt="">
+                        <h1>Maria</h1>
+                        <p>Terror psicológico, suspense e filmes desconfortáveis. Histórias intensas, muitas vezes
+                            sombrias,
+                            com temas de trauma, violência e tensão emocional constante.</p>
+                    </a>
+                </div>
+                <div class="grid1">
+                    <a href="pg7.html">
+                        <img src="assets/img/shawshank1.jpg" alt="">
+                        <h1>Letterboxd’s Top 10 Films</h1>
+                        <p>Atualizado em 12 de maio de 2026. Selecionado por Dave Vis, extraído daqui. Esta lista
+                            classifica longas-metragens de ficção pela avaliação média dos membros. Mais a adição de obras essenciais.</p>
+                    </a>
+                </div>
+
+
+            </div>
+        </div>
+
+
+
+
+
+    </section>
+    <script>
+        const videosAleatorios = [
+            "assets/vd/cranbe.mp4",
+            "assets/vd/comeandsee0musica+.mp4",
+            "assets/vd/pta0bom.mp4",
+            "assets/vd/wong2chu.mp4",
+            "assets/vd/tim.mp4",
+            "assets/vd/af.mp4",
+            "assets/vd/wong3fal.mp4"
+        ];
+        const videoElemento = document.getElementById('meuVideo'); /* procura no html o reprodutor */
+        const indiceAleatorio = Math.floor(Math.random() * videosAleatorios.length); /* are gera aleatorio soma */
+        const videoEscolhido = videosAleatorios[indiceAleatorio];
+        videoElemento.src = videoEscolhido;
+        const video = document.getElementById('meuVideo');
+        const btnSom = document.getElementById('btnSom');
+
+        btnSom.addEventListener('click', function () {
+            if (video.muted) {
+                video.muted = false;
+                btnSom.innerText = "Som On";
+            } else {
+                video.muted = true;
+                btnSom.innerText = "Som Off";
+            }
+        });
+    </script>
+    <footer class="rodape-limpo">
+        <p>&copy; LUMIER - Arquivo de Cinema</p>
+    </footer>
+</body>
+
+</html>
